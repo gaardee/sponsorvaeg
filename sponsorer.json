@@ -1,226 +1,207 @@
 [
     {
-      "navn": "Bageriet Sløjfen",
-      "adresse": "Ålekistevej 100",
-      "billede": "Bageriet-sløjfen.png"
+        "navn": "Aperto vine",
+        "adresse": "Jernbane Allé 50",
+        "billede": "Aperto.jpg"
     },
     {
-      "navn": "Bidstrup ure",
-      "adresse": "Jernbane Allé 37",
-      "billede": "bidstrup-logo.png"
+        "navn": "Bageriet Sløjfen",
+        "adresse": "Ålekistevej 100",
+        "billede": "Bageriet-sløjfen.png"
     },
     {
-      "navn": "Bog & Idé",
-      "adresse": "Kronen",
-      "billede": "Bog-og-ide.jpg"
+        "navn": "Bidstrup ure og smykker",
+        "adresse": "Jernbane Allé 37",
+        "billede": "bidstrup-logo.png"
     },
     {
-      "navn": "Legekæden",
-      "adresse": "Kronen",
-      "billede": "legekæden.png"
+        "navn": "Borelli Tømrer og Snedker",
+        "adresse": "Skjulhøj Allé 17",
+        "billede": "borelli.jpg"
     },
     {
-      "navn": "Borelli Tømrer og Snedker",
-      "adresse": "Skjulhøj Allé 17",
-      "billede": "borelli.jpg"
+        "navn": "Bog & Idé",
+        "adresse": "Kronen",
+        "billede": "Bog-og-ide.jpg"
     },
     {
-      "navn": "Børneloppen",
-      "adresse": "Frode Jakobsens plads 2",
-      "billede": "BoerneLoppen.png"
+        "navn": "Børneloppen",
+        "adresse": "Frode Jakobsens plads 2",
+        "billede": "BoerneLoppen.png"
     },
     {
-      "navn": "Chessy Mode",
-      "adresse": "Jernbane Allé 49",
-      "billede": "ChessyMode.png"
+        "navn": "Chessy Mode",
+        "adresse": "Jernbane Allé 49",
+        "billede": "ChessyMode.png"
     },
     {
-      "navn": "First party",
-      "adresse": "Rugvænget 44, 2630 Taastrup",
-      "billede": "firstparty_fb.jpg"
+        "navn": "First Party",
+        "adresse": "Rugvænget 44, 2630 Taastrup",
+        "billede": "firstparty_fb.jpg"
     },
     {
-      "navn": "Frisør Max",
-      "adresse": "Jernbane Allé 58",
-      "billede": "frisør-max.png"
+        "navn": "Føtex Vanløse",
+        "adresse": "Kronen",
+        "billede": "Føtex.jpg"
     },
     {
-      "navn": "Føtex Vanløse",
-      "adresse": "Kronen",
-      "billede": "Føtex.jpg"
+        "navn": "Frisør Maxx",
+        "adresse": "Jernbane Allé 58",
+        "billede": "frisør-max.png"
     },
     {
-      "navn": "Giant",
-      "adresse": "Jyllingevej 74",
-      "billede": "giant.jpg"
+        "navn": "Giant",
+        "adresse": "Jyllingevej 74",
+        "billede": "giant.jpg"
     },
     {
-      "navn": "Per Lang Glas",
-      "adresse": "Jernbane Allé 49",
-      "billede": "PerLangGlas.jpg"
+        "navn": "Globe Accounting",
+        "adresse": "",
+        "billede": "GlobeAccounting.png"
     },
     {
-      "navn": "Globe Accounting",
-      "billede": "GlobeAccounting.png"
+        "navn": "Jysk Vanløse",
+        "adresse": "Jernbane Allé 39A",
+        "billede": "jysk.png"
     },
     {
-      "navn": "Jysk",
-      "adresse": "Jernbane Allé 39A",
-      "billede": "jysk.png"
+        "navn": "Klinik for Fodterapi Vanløse",
+        "adresse": "Jernbane Allé 92, 2720 Vanløse",
+        "billede": "KlinikForFodterapi.jpg"
     },
     {
-      "navn": "Kailow A\/S",
-      "adresse": "Fjeldhammervej 5-9, 2610 Rødovre",
-      "billede": "Kailow.png"
+        "navn": "Kystbanen",
+        "adresse": "Jernbane Allé 99",
+        "billede": "Kystbanen.png"
     },
     {
-      "navn": "Kreta",
-      "adresse": "Jyllingevej 56",
-      "billede": "kreta.jpg"
+        "navn": "Madhjørnet",
+        "adresse": "Ålekistevej 143",
+        "billede": "Madhjoernet.jpg"
     },
     {
-      "navn": "Kystbanen",
-      "adresse": "Jernbane Allé 99",
-      "billede": "Kystbanen.png"
+        "navn": "Nørkleriet",
+        "adresse": "Jernbane Allé 28",
+        "billede": "nørkleriet.jpg"
     },
     {
-      "navn": "Lauritz Jensen",
-      "adresse": "Jyllingevej 62",
-      "billede": "LauritzJensen.jpg"
+        "navn": "Pizza Day and Night",
+        "adresse": "Jyllingevej 58",
+        "billede": "PizzaDayAndNight.jpg"
     },
     {
-      "navn": "Madhjørnet",
-      "adresse": "Ålekistevej 143",
-      "billede": "Madhjoernet.jpg"
+        "navn": "Realmæglerne Olesen og Christensen",
+        "adresse": "Ålekistevej 84",
+        "billede": "realmæglerne.png"
     },
     {
-      "navn": "Maler Bech Poulsen",
-      "adresse": "Ålekistevej 169",
-      "billede": "Maler-Bech-Poulsen.png"
+        "navn": "Renco",
+        "adresse": "",
+        "billede": ""
     },
     {
-      "navn": "Tømrer Michael N Johansen",
-      "adresse": "Jyllingevej 61",
-      "billede": "michael-n-johansen.jpg"
+        "navn": "Snevagten",
+        "adresse": "Brandstrupvej 10, 2610 Rødovre",
+        "billede": "snevagten.png"
     },
     {
-      "navn": "miniZOO Vanløse",
-      "adresse": "Kronen",
-      "billede": "minizoo.png"
+        "navn": "Steen & Ko",
+        "adresse": "Jernbane Allé 25",
+        "billede": "SteenOgKO.jpg"
     },
     {
-      "navn": "Nørkleriet",
-      "adresse": "Jernbane Allé 28",
-      "billede": "nørkleriet.jpg"
+        "navn": "Tang sko",
+        "adresse": "Jernbane Allé 45, 2720 Vanløse",
+        "billede": "tang-sko.jpg"
     },
     {
-      "navn": "Pizza Day and Night ",
-      "adresse": "Jyllingevej 58",
-      "billede": "PizzaDayAndNight.jpg"
+        "navn": "Tips og Lotto Kiosk",
+        "adresse": "Jernbane Allé 94, 2720 Vanløse",
+        "billede": "tipsoglotto.png"
     },
     {
-      "navn": "Realmæglerne Olesen og Christensen",
-      "adresse": "Ålekistevej 84",
-      "billede": "realmæglerne.png"
+        "navn": "Van Cykler",
+        "adresse": "Ålekistevej 145",
+        "billede": "vanCykler.jpg"
     },
     {
-      "navn": "Skechers",
-      "adresse": "Kronen",
-      "billede": "Skechers.jpg"
+        "navn": "Vanløse Farver",
+        "adresse": "Jydeholmen 63, 2720 København",
+        "billede": "vanlose-farver.jpg"
     },
     {
-      "navn": "Skjold Burne",
-      "adresse": "Jernbane Allé 45",
-      "billede": "skjold-burne.jpg"
+        "navn": "Vinløse",
+        "adresse": "Jernbane Allé 80",
+        "billede": "VINLOeSE.png"
     },
     {
-      "navn": "Slikland",
-      "adresse": "Ålekistevej 81",
-      "billede": "Slikland.jpg"
+        "navn": "Salon Retro",
+        "adresse": "Jernbane Allé 97",
+        "billede": "SalonRetro.png"
     },
     {
-      "navn": "Steen & Ko",
-      "adresse": "Jernbane Allé 25",
-      "billede": "SteenOgKO.jpg"
+        "navn": "Netto",
+        "adresse": "Jernbane Allé 54",
+        "billede": "netto.svg"
     },
     {
-      "navn": "Super Brugsen Vanløse",
-      "adresse": "Ålekistevej 75",
-      "billede": "super-brugsen.png"
+        "navn": "365discount",
+        "adresse": "Jernbane Allé 53",
+        "billede": "365discount.png"
     },
     {
-      "navn": "Van Cykler",
-      "adresse": "Ålekistevej 145",
-      "billede": "vanCykler.jpg"
+        "navn": "Burger King",
+        "adresse": "Jernbane Allé 44",
+        "billede": "Burger_King.png"
     },
     {
-      "navn": "Vinløse",
-      "adresse": "Jernbane Allé 80",
-      "billede": "VINLOeSE.png"
+        "navn": "Skjold Burne",
+        "adresse": "Jernbane Allé 45",
+        "billede": "skjold-burne.jpg"
     },
     {
-      "navn": "Aperto",
-      "adresse": "Jernbane Allé 50",
-      "billede": "Aperto.jpg"
+        "navn": "Netto",
+        "adresse": "Ålekistevej 168-172",
+        "billede": "netto.svg"
     },
     {
-      "navn": "Rema 1000 Vanløse",
-      "adresse": "Jyllingevej 66",
-      "billede": "rema.jpg"
+        "navn": "Rema 1000 Vanløse",
+        "adresse": "Jyllingevej 66",
+        "billede": "rema.jpg"
     },
     {
-      "navn": "Snevagten",
-      "adresse": "Brandstrupvej 10, 2610 Rødovre",
-      "billede": "snevagten.png"
+        "navn": "Emmerys",
+        "adresse": "Kronen",
+        "billede": "emmerys.svg"
     },
     {
-      "navn": "Ume Asian Supermarket",
-      "adresse": "Jernbane Allé 56, 2720 Vanløse",
-      "billede": "ume.jpg"
+        "navn": "Lagkagehuset",
+        "adresse": "Kronen",
+        "billede": "Lagkagehuset.png"
     },
     {
-      "navn": "Dit livs tale v/ Sophie Dam",
-      "adresse": "",
-      "billede": "dit-livs-tale.webp"
+        "navn": "Skyfone",
+        "adresse": "Kronen",
+        "billede": "skyfone.png"
     },
     {
-      "navn": "Brdr. Simonsen Vanløse",
-      "adresse": "Frode Jakobsens Pl 2, 2720 København",
-      "billede": "brdr-simonsen-1.png"
+        "navn": "Imerco",
+        "adresse": "Kronen",
+        "billede": "imerco.svg"
     },
     {
-      "navn": "Klinik for fodterapi Vanløse",
-      "adresse": "Jernbane Alle 92, 2720 Vanløse",
-      "billede": "KlinikForFodterapi.jpg"
+        "navn": "Sinnerup",
+        "adresse": "Kronen",
+        "billede": "sinnerup_black-1024x230.png"
     },
     {
-      "navn": "Tang sko",
-      "adresse": "Jernbane Allé 45, 2720 Vanløse",
-      "billede": "tang-sko.jpg"
+        "navn": "Vanløse Fodterapi",
+        "adresse": "Helga Larsens Plads 14",
+        "billede": "vanlose-fodterapi.png"
     },
     {
-      "navn": "Tiger Vanløse",
-      "adresse": "Kronen",
-      "billede": "tiger.webp"
-    },
-    {
-      "navn": "Tips og Lotto Kiosk",
-      "adresse": "Jernbane Allé 94, 2720 Vanløse",
-      "billede": "tipsoglotto.png"
-    },
-    {
-      "navn": "Vanløse Farver",
-      "adresse": "Jydeholmen 63, 2720 København",
-      "billede": "vanlose-farver.jpg"
-    },
-    {
-      "navn": "Custom Ka'fe",
-      "adresse": "Jernbane Allé 52. 2720 Vanløse",
-      "billede": "customkafe.jpg"
-    },
-    {
-      "navn": "Vanløse Bistro",
-      "adresse": "Dronninglundvej 10, 2720 København",
-      "billede": "Vanlose-bistro.jpg"
+        "navn": "Cafe Kaiser",
+        "adresse": "Kronen",
+        "billede": "cafe-kaiser.svg"
     }
 ]

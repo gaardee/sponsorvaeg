@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Sponsorer til FDF K 19 - Vanløses julemarked</title>
+	<style>
+		html, body {
+			height: 100%;
+			margin: 0;
+			padding: 0;
+			background: white;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			overflow: hidden;
+		}
+
+		header {
+			height: 5vw;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: white;
+			background-color: #5e8ab4;
+		}
+
+		header h1 {
+			margin: 0;
+			font-size: 2.6vw;
+			font-weight: 700;
+		}
+
+		#carousel {
+			position: relative;
+			height: calc(100% - 6vw);
+		}
+
+		.slide {
+			position: absolute;
+			inset: 0;
+			display: flex;
+			flex-direction: column;
+			opacity: 0;
+			transition: opacity 0.8s ease-in-out;
+		}
+
+		.slide.active {
+			opacity: 1;
+		}
+
+		.logo {
+			height: 40vw;
+			margin: 0 10px;
+			background-color: white;
+			background-repeat: no-repeat;
+			background-position: center;
+			background-size: contain;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		/* Vises når en sponsor ikke har et logo */
+		.logo .fallback {
+			font-size: 6vw;
+			font-weight: 700;
+			color: #5e8ab4;
+			text-align: center;
+			padding: 0 5vw;
+		}
+
+		.caption {
+			background-color: #ccc;
+			padding: 0 20px;
+		}
+
+		.caption h1 {
+			margin: 0.5em 0;
+			font-size: 30pt;
+			text-align: center;
+			color: #333;
+			font-weight: 700;
+		}
+
+		/* Usynlige klikzoner til at skifte manuelt */
+		.control {
+			position: absolute;
+			top: 0;
+			bottom: 0;
+			width: 15%;
+			cursor: pointer;
+			z-index: 2;
+		}
+
+		.control.prev { left: 0; }
+		.control.next { right: 0; }
+
+		#error {
+			padding: 2em;
+			font-size: 20pt;
+			color: #a00;
+			text-align: center;
+		}
+	</style>
+</head>
+
+<body>
+	<header>
+		<h1 id="title">Sponsorer til FDF K 19 - Vanløses julemarked</h1>
+	</header>
+
+	<div id="carousel">
+		<div class="control prev"></div>
+		<div class="control next"></div>
+	</div>
+
+	<script>
+		const JSON_FILE = "sponsorer.json";
+		const INTERVAL_MS = 5000; // tid pr. sponsor
+
+		const year = new Date().getFullYear();
+		const titleText = "Sponsorer til FDF K 19 - Vanløses julemarked " + year;
+		document.title = titleText;
+		document.getElementById("title").textContent = titleText;
+
+		const carousel = document.getElementById("carousel");
+		let slides = [];
+		let current = 0;
+		let timer = null;
+
+		function buildSlide(sponsor) {
+			const slide = document.createElement("div");
+			slide.className = "slide";
+
+			const logo = document.createElement("div");
+			logo.className = "logo";
+			if (sponsor.billede) {
+				logo.style.backgroundImage = "url('billeder/" + encodeURI(sponsor.billede) + "')";
+			} else {
+				const fallback = document.createElement("div");
+				fallback.className = "fallback";
+				fallback.textContent = sponsor.navn;
+				logo.appendChild(fallback);
+			}
+
+			const caption = document.createElement("div");
+			caption.className = "caption";
+			const h1 = document.createElement("h1");
+			h1.textContent = sponsor.navn;
+			if (sponsor.adresse) {
+				h1.append(" - ");
+				const i = document.createElement("i");
+				i.textContent = sponsor.adresse;
+				h1.appendChild(i);
+			}
+			caption.appendChild(h1);
+
+			slide.append(logo, caption);
+			return slide;
+		}
+
+		function show(index) {
+			if (!slides.length) return;
+			slides[current].classList.remove("active");
+			current = (index + slides.length) % slides.length;
+			slides[current].classList.add("active");
+		}
+
+		function restartTimer() {
+			clearInterval(timer);
+			timer = setInterval(() => show(current + 1), INTERVAL_MS);
+		}
+
+		carousel.querySelector(".prev").addEventListener("click", () => { show(current - 1); restartTimer(); });
+		carousel.querySelector(".next").addEventListener("click", () => { show(current + 1); restartTimer(); });
+		document.addEventListener("keydown", (e) => {
+			if (e.key === "ArrowLeft") { show(current - 1); restartTimer(); }
+			if (e.key === "ArrowRight") { show(current + 1); restartTimer(); }
+		});
+
+		fetch(JSON_FILE, { cache: "no-store" })
+			.then((res) => {
+				if (!res.ok) throw new Error(res.status + " " + res.statusText);
+				return res.json();
+			})
+			.then((sponsors) => {
+				slides = sponsors.map(buildSlide);
+				slides.forEach((s) => carousel.appendChild(s));
+				show(0);
+				restartTimer();
+			})
+			.catch((err) => {
+				const div = document.createElement("div");
+				div.id = "error";
+				div.textContent = "Kunne ikke indlæse " + JSON_FILE + ": " + err.message;
+				carousel.appendChild(div);
+			});
+	</script>
+</body>
+
+</html>
