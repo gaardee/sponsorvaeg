@@ -1,0 +1,242 @@
+[
+  {
+    "navn": "Sportswear",
+    "adresse": "Grøndals Parkvej 108",
+    "billede": "sportswear.png"
+  },
+  {
+    "navn": "Frisør Sartil",
+    "adresse": "Helga Larsens Plads 12",
+    "billede": "frisør-sartil.jpg"
+  },
+  {
+    "navn": "Steen & Ko",
+    "adresse": "Jernbane Allé 25",
+    "billede": "SteenOgKO.jpg"
+  },
+  {
+    "navn": "Nørkleriet",
+    "adresse": "Jernbane Allé 28",
+    "billede": "nørkleriet.jpg"
+  },
+  {
+    "navn": "Vanløse Tasty Bagel",
+    "adresse": "Jernbane Allé 31",
+    "billede": "vanløse-tasty-bagel.png"
+  },
+  {
+    "navn": "Basic hair",
+    "adresse": "Jernbane alle 37",
+    "billede": "basic_logo.png"
+  },
+  {
+    "navn": "Bistrup ure",
+    "adresse": "Jernbane Allé 37",
+    "billede": "bidstrup-logo.png"
+  },
+  {
+    "navn": "Skjold Burne",
+    "adresse": "Jernbane Allé 45",
+    "billede": "skjold-burne.jpg"
+  },
+  {
+    "navn": "Synoptik",
+    "adresse": "Jernbane Allé 45",
+    "billede": "synoptik.png"
+  },
+  {
+    "navn": "Chessy Mode",
+    "adresse": "Jernbane Allé 49",
+    "billede": "ChessyMode.png"
+  },
+  {
+    "navn": "Irma",
+    "adresse": "Jernbane Allé 53",
+    "billede": "irma.jpeg"
+  },
+  {
+    "navn": "Frisør Max ( Andre’ )",
+    "adresse": "Jernbane Allé 58",
+    "billede": "frisør-max.png"
+  },
+  {
+    "navn": "EDC v. Poul Erik Bech",
+    "adresse": "Jernbane Allé 77",
+    "billede": "edc.jpeg"
+  },
+  {
+    "navn": "Vanløse Cykler",
+    "adresse": "Jernbane Allé 88 B",
+    "billede": "vanløse-cykelcenter.png"
+  },
+  {
+    "navn": "Flügger",
+    "adresse": "Jydeholmen 63",
+    "billede": "flugger.png"
+  },
+  {
+    "navn": "Tømrer Michael N Johansen",
+    "adresse": "Jyllingevej 61",
+    "billede": "michael-n-johansen.jpg"
+  },
+  {
+    "navn": "Matas",
+    "adresse": "Kronen",
+    "billede": "matas.png"
+  },
+  {
+    "navn": "Bog & Idé",
+    "adresse": "Kronen",
+    "billede": "Bog-og-ide.jpg"
+  },
+  {
+    "navn": "Borelli Tømrer og Snedker",
+    "adresse": "Skjulhøj Allé 17",
+    "billede": "borelli.jpg"
+  },
+  {
+    "navn": "Bageriet Sløjfen",
+    "adresse": "Ålekistevej 100",
+    "billede": "Bageriet-sløjfen.png"
+  },
+  {
+    "navn": "Stjernerenseriet",
+    "adresse": "Ålekistevej 103",
+    "billede": "stjernerenseriet.png"
+  },
+  {
+    "navn": "Frisør Käehne",
+    "adresse": "Ålekistevej 143",
+    "billede": "kaehne.png"
+  },
+  {
+    "navn": "Den gamle kaffebar",
+    "adresse": "Ålekistevej 143",
+    "billede": "dengamlekaffebar-logo.jpg"
+  },
+  {
+    "navn": "Van Cykler",
+    "adresse": "Ålekistevej 145",
+    "billede": "vanCykler.jpg"
+  },
+  {
+    "navn": "Maler Bech Poulsen",
+    "adresse": "Ålekistevej 169",
+    "billede": "Maler-Bech-Poulsen.png"
+  },
+  {
+    "navn": "Nini Sushi",
+    "adresse": "Ålekistevej 195",
+    "billede": "Nini-Sushi.jpg"
+  },
+  {
+    "navn": "Søkvist El-Anlæg.A/S",
+    "adresse": "Ålekistevej 36",
+    "billede": "sokvist.jpg"
+  },
+  {
+    "navn": "Kajs Foto",
+    "adresse": "Ålekistevej 42",
+    "billede": "Kajs-Foto.jpg"
+  },
+  {
+    "navn": "Mikis pizzaria",
+    "adresse": "Ålekistevej 44",
+    "billede": "Mikis-pizza.png"
+  },
+  {
+    "navn": "Bonsai hjørnet",
+    "adresse": "Ålekistevej 63",
+    "billede": "bonsaihjørnet.jpg"
+  },
+  {
+    "navn": "Låsesmed, Sikret",
+    "adresse": "Ålekistevej 66",
+    "billede": "Låsesmed-Sikret.png"
+  },
+  {
+    "navn": "Klinik for Fodterapi",
+    "adresse": "Ålekistevej 70",
+    "billede": "KlinikForFodterapi.jpg"
+  },
+  {
+    "navn": "Super Brugsen",
+    "adresse": "Ålekistevej 75",
+    "billede": "super-brugsen.png"
+  },
+  {
+    "navn": "Realmæglerne Olesen og Christensen",
+    "adresse": "Ålekistevej 84",
+    "billede": "realmæglerne.png"
+  },
+  {
+    "navn": "Kebabhouse",
+    "adresse": "Ålekistevej 84",
+    "billede": "kebabhouse.jpg"
+  },
+  {
+    "navn": "Giant",
+    "adresse": "Jyllingvej 74",
+    "billede": "giant.jpg"
+  },
+  {
+    "navn": "Ladcyklen",
+    "adresse": "Jernbane Allé 19",
+    "billede": "ladcyklen-logo.png"
+  },
+  {
+    "navn": "Arpoteket jernbane alle",
+    "adresse": "Jernbane Allé 31",
+    "billede": "apotek-jernbane-alle.jpg"
+  },
+  {
+    "navn": "Vanløse Fodterapi",
+    "adresse": "Helga Larsens Plads 14",
+    "billede": "vanlose-fodterapi.png"
+  },
+  {
+    "navn": "Frisør Glade/Nielsen",
+    "adresse": "Jydeholmen 46",
+    "billede": "frisor-glade-nielsen.png"
+  },
+  {
+    "navn": "Dominic hundefrisør",
+    "adresse": "Jydeholmen 46",
+    "billede": "dominics.png"
+  },
+  {
+    "navn": "First party",
+    "adresse": "Rugvænget 44, 2630 Taastrup",
+    "billede": "firstparty_fb.jpg"
+  },
+  {
+    "navn": "Sinnerup",
+    "adresse": "Kronen",
+    "billede": "sinnerup_black-1024x230.png"
+  },
+  {
+    "navn": "LILLE/studio",
+    "adresse": "Jernbane Allé 60",
+    "billede": "lille-studio.png"
+  },
+  {
+    "navn": "Bofty",
+    "adresse": "Jernbane Allé 60",
+    "billede": "bofty.svg"
+  },
+  {
+    "navn": "Vanløse Bistro",
+    "adresse": "Dronninglundvej 10",
+    "billede": "Vanlose-bistro.jpg"
+  },
+  {
+    "navn": "UMI Sushi",
+    "adresse": "Jernbane Allé 48",
+    "billede": "umi.jpg"
+  },
+  {
+    "navn": "Kailow A/S",
+    "adresse": "Fjeldhammervej 5-9, 2610 Rødovre",
+    "billede": "kailow_logo.webp"
+  }
+]

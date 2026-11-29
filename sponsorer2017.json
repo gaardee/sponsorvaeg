@@ -1,0 +1,307 @@
+[
+    {
+       "billede":"ABblomster.jpg",
+       "navn":"A.B. Blomster",
+       "adresse":"Ålekistvej 209"
+    },
+    {
+       "billede":"air-marsh.png",
+       "navn":"Air Marsh",
+       "adresse":"Jernbane Allé 80"
+    },
+    {
+       "billede":"arbejdernes-landsbank.jpg",
+       "navn":"Arbejdernes Landsbank",
+       "adresse":"Jernbane Allé 66"
+    },
+    {
+       "billede":"Bageriet-sløjfen.png",
+       "navn":"Bageriet Sløjfen",
+       "adresse":"Ålekistevej 100"
+    },
+    {
+       "billede":"bidstrup-logo.png",
+       "navn":"Bistrup ure",
+       "adresse":"Jernbane Allé 37"
+    },
+    {
+       "billede":"Bog-og-ide.jpg",
+       "navn":"Bog og Idé",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"bonsaihjørnet.jpg",
+       "navn":"Bonsai hjørnet",
+       "adresse":"Ålekistevej 63"
+    },
+    {
+       "billede":"Coco-Clementine_Kronen.png",
+       "navn":"Café Coco Clementime",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"cafe-phister.jpg",
+       "navn":"Cafe Phister",
+       "adresse":"Jernbane Allé 78"
+    },
+    {
+       "billede":"Candy-Time.png",
+       "navn":"Candy Time",
+       "adresse":"Ålekistevej 40"
+    },
+    {
+       "billede":"ChessyMode.png",
+       "navn":"Chessy Mode",
+       "adresse":"Jernbane Allé 49"
+    },
+    {
+       "billede":"cykelexperten_logo.png",
+       "navn":"Cykelexperten",
+       "adresse":"Slotsherrensvej 103"
+    },
+    {
+       "billede":"danbolig.png",
+       "navn":"Danbolig",
+       "adresse":"Jernbane Allé 54"
+    },
+    {
+       "billede":"deresFrisør.jpg",
+       "navn":"Deres Frisør",
+       "adresse":"Ålekistevej 70"
+    },
+    {
+       "billede":"edc.jpeg",
+       "navn":"EDC v. Poul Erik Bech",
+       "adresse":"Jernbane Allé 77"
+    },
+    {
+       "billede":"fiskafeen.png",
+       "navn":"Fiskafeen",
+       "adresse":"Jernbane Allé 48"
+    },
+    {
+       "billede":"FloraHaven.jpg",
+       "navn":"Florahaven",
+       "adresse":"Ålekistevej 68"
+    },
+    {
+       "billede":"flugger.png",
+       "navn":"Flügger",
+       "adresse":"Jydeholmen 63"
+    },
+    {
+       "billede":"kaehne.png",
+       "navn":"Frisør Käehne",
+       "adresse":"Ålekistevej 143"
+    },
+    {
+       "billede":"frisør-max.png",
+       "navn":"Frisør Max ( Andre’ )",
+       "adresse":"Jernbane Allé 58"
+    },
+    {
+       "billede":"frisør-sartil.jpg",
+       "navn":"Frisør Sartil",
+       "adresse":"Helga Larsens Plads 12"
+    },
+    {
+       "billede":"Føtex.jpg",
+       "navn":"Føtex",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"GuldsmedMLarsen.jpeg",
+       "navn":"Guldsmed M. Larsen",
+       "adresse":"Jernbane Allé 60"
+    },
+    {
+       "billede":"irma.jpeg",
+       "navn":"Irma",
+       "adresse":"Jernbane Allé 53"
+    },
+    {
+       "billede":"jysk.png",
+       "navn":"Jysk sengetøjslager",
+       "adresse":"Jernbane Allé 39A"
+    },
+    {
+       "billede":"Kajs-Foto.jpg",
+       "navn":"Kajs Foto",
+       "adresse":"Ålekistevej 42"
+    },
+    {
+       "billede":"KlinikForFodterapi.jpg",
+       "navn":"Klinik for Fodterapi",
+       "adresse":"Ålekistevej 70"
+    },
+    {
+       "billede":"klip-e.jpg",
+       "navn":"Klip E",
+       "adresse":"Jydeholmen 51"
+    },
+    {
+       "billede":"kør-klar-cykler.jpg",
+       "navn":"Kørklar Cykler",
+       "adresse":"Jernbane Allé 28"
+    },
+    {
+       "billede":"Lagkagehuset.png",
+       "navn":"Lagkagehuset",
+       "adresse":"Kronen & Jernbane Allé 52"
+    },
+    {
+       "billede":"loungestyle-vanlose.png",
+       "navn":"Lougestyle",
+       "adresse":"Jernbane Allé 95"
+    },
+    {
+       "billede":"Løve-Apotek-Vanløse.jpg",
+       "navn":"Løve Apoteket",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"Låsesmed-Sikret.png",
+       "navn":"Låsesmed, Sikret",
+       "adresse":"Ålekistevej 66"
+    },
+    {
+       "billede":"Maler-Bech-Poulsen.png",
+       "navn":"Maler Bech Poulsen",
+       "adresse":"Ålekistevej 169"
+    },
+    {
+       "billede":"Mikis-pizza.png",
+       "navn":"Mikis pizzaria",
+       "adresse":"Ålekistevej 44"
+    },
+    {
+       "billede":"Nini-Sushi.jpg",
+       "navn":"Nini Sushi",
+       "adresse":"Ålekistevej 195"
+    },
+    {
+       "billede":"nordea.png",
+       "navn":"Nordea",
+       "adresse":"Jernbane Allé 47"
+    },
+    {
+       "billede":"nørkleriet.jpg",
+       "navn":"Nørkleriet",
+       "adresse":"Jernbane Allé 28"
+    },
+    {
+       "billede":"PerLangGlas.jpg",
+       "navn":"Per Lang Glas",
+       "adresse":"Jernbane Allé 50"
+    },
+    {
+       "billede":"realmæglerne.png",
+       "navn":"Realmæglerne Olesen og Christensen",
+       "adresse":"Ålekistevej 84"
+    },
+    {
+       "billede":"Repfone_Kronen.png",
+       "navn":"Repfone",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"Rituals_Kronen.png",
+       "navn":"Rituals",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"Skechers.png",
+       "navn":"Skechers",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"skjold-burne.jpg",
+       "navn":"Skjold Burne",
+       "adresse":"Jernbane Allé 45"
+    },
+    {
+       "billede":"SkomagerStationen.png",
+       "navn":"Skomager i Vanløse Station",
+       "adresse":"Jernbane Allé 46"
+    },
+    {
+       "billede":"skomagerdrengen.png",
+       "navn":"Skomagerdrengen",
+       "adresse":"Jernbane Allé 65"
+    },
+    {
+       "billede":"Smukkere-Nu.jpg",
+       "navn":"Smukkere nu",
+       "adresse":"Ålekistevej 190"
+    },
+    {
+       "billede":"SteenOgKO.jpg",
+       "navn":"Steen & Ko",
+       "adresse":"Jernbane Allé 25"
+    },
+    {
+       "billede":"stjernerenseriet.png",
+       "navn":"Stjernerenseriet",
+       "adresse":"Ålekistevej 103"
+    },
+    {
+       "billede":"super-brugsen.png",
+       "navn":"Super Brugsen",
+       "adresse":"Ålekistevej 75"
+    },
+    {
+       "billede":"synoptik.png",
+       "navn":"Synoptik",
+       "adresse":"Jernbane Allé 45"
+    },
+    {
+       "billede":"sokvist.jpg",
+       "navn":"Søkvist El-Anlæg.A/S",
+       "adresse":"Ålekistevej 36"
+    },
+    {
+       "billede":"tang-sko.jpg",
+       "navn":"Tang Sko",
+       "adresse":"Jernbane Allé 45"
+    },
+    {
+       "billede":"thiele_herningcentret.jpg",
+       "navn":"Thiele",
+       "adresse":"Kronen "
+    },
+    {
+       "billede":"vanCykler.jpg",
+       "navn":"Van Cykler",
+       "adresse":"Ålekistevej 145"
+    },
+    {
+       "billede":"vanløse-cykelcenter.png",
+       "navn":"Vanløse Cykler",
+       "adresse":"Jernbane Allé 88 B"
+    },
+    {
+       "billede":"vanløse-fiskehus.png",
+       "navn":"Vanløse Fiskehus",
+       "adresse":"Jydeholmen 5"
+    },
+    {
+       "billede":"vanløse-pizzaria.jpg",
+       "navn":"Vanløse Pizza",
+       "adresse":"Jernbane Allé 70"
+    },
+    {
+       "billede":"nam-nam-slik.png",
+       "navn":"Vanløse Slik",
+       "adresse":"Jernbane Allé 60"
+    },
+    {
+       "billede":"vanløse-tasty-bagel.png",
+       "navn":"Vanløse Tasty Bagel",
+       "adresse":"Jernbane Allé 31"
+    },
+    {
+       "billede":"vanløse-trælast_XL-BYG.jpg",
+       "navn":"XL Byg Vanløse Trælasthandel A/S",
+       "adresse":"Jydeholmen 6"
+    }
+ ]
