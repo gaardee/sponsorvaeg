@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Sponsoroversigt - FDF K 19</title>
+	<style>
+		:root {
+			/* Kvadratets side: så stort som vinduet tillader */
+			--s: min(100vw, 100vh);
+			--blue: #5e8ab4;
+		}
+
+		html, body {
+			height: 100%;
+			margin: 0;
+			background: #eee;
+			font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+			overflow: hidden;
+		}
+
+		body {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		#square {
+			width: var(--s);
+			height: var(--s);
+			box-sizing: border-box;
+			background: white;
+			display: flex;
+			flex-direction: column;
+			padding: calc(var(--s) * 0.02);
+			gap: calc(var(--s) * 0.015);
+		}
+
+		header {
+			background: var(--blue);
+			color: white;
+			text-align: center;
+			border-radius: calc(var(--s) * 0.012);
+			padding: calc(var(--s) * 0.014) calc(var(--s) * 0.02);
+		}
+
+		header h1 {
+			margin: 0;
+			font-size: calc(var(--s) * 0.04);
+			font-weight: 700;
+			line-height: 1.1;
+		}
+
+		header p {
+			margin: calc(var(--s) * 0.006) 0 0;
+			font-size: calc(var(--s) * 0.022);
+		}
+
+		#grid {
+			flex: 1;
+			min-height: 0;
+			display: grid;
+			gap: calc(var(--s) * 0.008);
+			/* kolonner/rækker sættes fra JavaScript ud fra antallet af sponsorer */
+		}
+
+		.cell {
+			min-width: 0;
+			min-height: 0;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			border: 1px solid #e2e2e2;
+			border-radius: calc(var(--s) * 0.008);
+			padding: calc(var(--s) * 0.006);
+			box-sizing: border-box;
+		}
+
+		.logo {
+			flex: 1;
+			width: 100%;
+			min-height: 0;
+			background-repeat: no-repeat;
+			background-position: center;
+			background-size: contain;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		/* Vises når en sponsor ikke har et logo */
+		.logo .fallback {
+			font-weight: 700;
+			color: var(--blue);
+			text-align: center;
+			font-size: calc(var(--s) * 0.022);
+			line-height: 1.1;
+		}
+
+		.name {
+			margin-top: calc(var(--s) * 0.004);
+			font-size: calc(var(--s) * 0.0135);
+			line-height: 1.15;
+			color: #333;
+			text-align: center;
+			font-weight: 600;
+			width: 100%;
+			overflow: hidden;
+			display: -webkit-box;
+			-webkit-line-clamp: 2;
+			-webkit-box-orient: vertical;
+		}
+
+		#error {
+			padding: 2em;
+			color: #a00;
+			text-align: center;
+		}
+	</style>
+</head>
+
+<body>
+	<div id="square">
+		<header>
+			<h1>Tak til vores sponsorer</h1>
+			<p id="subtitle">FDF K 19 - Vanløses julemarked</p>
+		</header>
+		<div id="grid"></div>
+	</div>
+
+	<script>
+		const JSON_FILE = "sponsorer.json";
+
+		document.getElementById("subtitle").textContent =
+			"FDF K 19 - Vanløses julemarked " + new Date().getFullYear();
+
+		const grid = document.getElementById("grid");
+
+		function buildCell(sponsor) {
+			const cell = document.createElement("div");
+			cell.className = "cell";
+
+			const logo = document.createElement("div");
+			logo.className = "logo";
+			if (sponsor.billede) {
+				logo.style.backgroundImage = "url('billeder/" + encodeURI(sponsor.billede) + "')";
+			} else {
+				const fallback = document.createElement("div");
+				fallback.className = "fallback";
+				fallback.textContent = sponsor.navn;
+				logo.appendChild(fallback);
+			}
+
+			cell.appendChild(logo);
+
+			// Navnet under logoet (ikke nødvendigt når navnet allerede står i stedet for logoet)
+			if (sponsor.billede) {
+				const name = document.createElement("div");
+				name.className = "name";
+				name.textContent = sponsor.navn;
+				cell.appendChild(name);
+			}
+			return cell;
+		}
+
+		fetch(JSON_FILE, { cache: "no-store" })
+			.then((res) => {
+				if (!res.ok) throw new Error(res.status + " " + res.statusText);
+				return res.json();
+			})
+			.then((sponsors) => {
+				// Så kvadratisk et gitter som muligt, fx 41 sponsorer -> 7 x 6
+				const cols = Math.ceil(Math.sqrt(sponsors.length));
+				const rows = Math.ceil(sponsors.length / cols);
+				grid.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+				grid.style.gridTemplateRows = `repeat(${rows}, minmax(0, 1fr))`;
+				sponsors.forEach((s) => grid.appendChild(buildCell(s)));
+			})
+			.catch((err) => {
+				const div = document.createElement("div");
+				div.id = "error";
+				div.textContent = "Kunne ikke indlæse " + JSON_FILE + ": " + err.message;
+				grid.appendChild(div);
+			});
+	</script>
+</body>
+
+</html>
